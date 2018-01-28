@@ -1,0 +1,1 @@
+* [INCLUDING A DIFFERENT JQUERY VERSION IN WORDPRESS](https://wpengine.com/support/including-a-different-jquery-version-in-wordpress/)
