@@ -1,2 +1,2 @@
-*[debug-bar](https://wordpress.org/plugins/debug-bar/)
-*[kint-debugger](https://wordpress.org/plugins/kint-debugger/)
+* [Debug-bar](https://wordpress.org/plugins/debug-bar/)
+* [Kint-debugger](https://wordpress.org/plugins/kint-debugger/)
