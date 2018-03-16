@@ -1,0 +1,1 @@
+* [Adding Apache virtual host  + open server port for mobile devices teting on localhost](https://stackoverflow.com/questions/41445086/test-apache-site-on-mobile-phone-locally)
