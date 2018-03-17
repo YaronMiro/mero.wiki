@@ -6,4 +6,6 @@
 
 
 * **Wordpress image upload:** (generate thumbs) missing packages:
-`$ sudo apt-get install php5.6-gd`
+
+   Install depanted packages: `$ sudo apt-get install php5.6-gd`
+   verify if package is installed with `php_info()`
