@@ -5,3 +5,5 @@
 * [Wordpress load script or styles from a cdn](https://stackoverflow.com/questions/40403364/how-to-enqueue-scripts-in-wordpress-from-cdn)
 
 * [Wordpres "action" hooks cycle and order of actions by list](https://codex.wordpress.org/Plugin_API/Action_Reference)
+
+*[Relative URL in Wordpress](https://deluxeblogtips.com/relative-urls/)
