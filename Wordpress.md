@@ -7,3 +7,5 @@
 * [Wordpres "action" hooks cycle and order of actions by list](https://codex.wordpress.org/Plugin_API/Action_Reference)
 
 * [Relative URL in Wordpress](https://deluxeblogtips.com/relative-urls/)
+
+* [Add custom admin WYSIWYG editor style](https://gist.github.com/YaronMiro/1b51d01bb6d8edb28efd1cdde21aa73c)
