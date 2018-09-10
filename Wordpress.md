@@ -6,4 +6,4 @@
 
 * [Wordpres "action" hooks cycle and order of actions by list](https://codex.wordpress.org/Plugin_API/Action_Reference)
 
-*[Relative URL in Wordpress](https://deluxeblogtips.com/relative-urls/)
+* [Relative URL in Wordpress](https://deluxeblogtips.com/relative-urls/)
