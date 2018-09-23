@@ -6,4 +6,4 @@
 
 * [Custom Plugin Generator](https://wppb.me/)
 
-* [Creating a Custom Plugin](https://scotch.io/tutorials/how-to-build-a-wordpress-plugin-part-1)
+* [Creating a Custom Plugin Tutorial](https://scotch.io/tutorials/how-to-build-a-wordpress-plugin-part-1)
