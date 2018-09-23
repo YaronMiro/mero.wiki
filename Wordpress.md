@@ -9,3 +9,5 @@
 * [Relative URL in Wordpress](https://deluxeblogtips.com/relative-urls/)
 
 * [Add custom admin WYSIWYG editor style](https://gist.github.com/YaronMiro/1b51d01bb6d8edb28efd1cdde21aa73c)
+
+* [Custom Post Type Generator](https://generatewp.com/post-type/)
