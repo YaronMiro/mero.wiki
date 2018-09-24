@@ -11,3 +11,5 @@
 * [Add custom admin WYSIWYG editor style](https://gist.github.com/YaronMiro/1b51d01bb6d8edb28efd1cdde21aa73c)
 
 * [Custom Post Type Generator](https://generatewp.com/post-type/)
+
+* [Add a custom posts list columns](https://wordpress.stackexchange.com/a/116286)
