@@ -12,6 +12,4 @@
 
 * [Custom Post Type Generator](https://generatewp.com/post-type/)
 
-* [Add a custom posts list columns 1](https://wordpress.stackexchange.com/a/116286)
-
-* [Add a custom posts list columns 2](https://codex.wordpress.org/Plugin_API/Action_Reference/manage_posts_custom_column)
+* [Add a custom posts list columns](https://codex.wordpress.org/Plugin_API/Action_Reference/manage_$post_type_posts_custom_column)
