@@ -1,3 +1,7 @@
+** Responsive images:
+
+* [srcset images toturial](https://www.malthemilthers.com/responsive-images-and-how-to-implement-them-in-wordpress/)
+
 **Wordpress image upload:** (generate thumbs) missing packages:
 
 * Install dependent packages: `$ sudo apt-get install php5.6-gd`,
