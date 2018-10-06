@@ -2,6 +2,8 @@
 
 * [TinyMce 3.X with google fonts - custom integration](https://stackoverflow.com/a/24290867)
 
+* [TinyMce - Custom style formats](https://torquemag.io/2016/09/add-custom-styles-wordpress-editor-manually-via-plugin/)
+
 
 
 
