@@ -4,6 +4,9 @@
 
 * [TinyMce - Custom style formats](https://torquemag.io/2016/09/add-custom-styles-wordpress-editor-manually-via-plugin/)
 
+* [TinyMce - Offical Codex doc - Custom style formats](https://codex.wordpress.org/TinyMCE_Custom_Styles)
+
+
 
 
 
