@@ -12,4 +12,6 @@
 
 * [Custom Post Type Generator](https://generatewp.com/post-type/)
 
+* [Localhost set-up files permissions](https://gist.github.com/lajlev/8236014)
+
 * [Add a custom posts list columns](https://codex.wordpress.org/Plugin_API/Action_Reference/manage_$post_type_posts_custom_column)
